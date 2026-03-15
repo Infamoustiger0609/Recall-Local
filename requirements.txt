@@ -1,0 +1,14 @@
+﻿watchdog
+pynput
+pillow
+pymupdf
+chromadb
+pystray
+sentence-transformers
+byaldi
+easyocr
+PyYAML
+python-docx
+numpy
+torch
+open-clip-torch

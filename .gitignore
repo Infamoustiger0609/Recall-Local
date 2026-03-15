@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+
+# Models and database (too large for GitHub)
+data/
+*.db
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test_search.py

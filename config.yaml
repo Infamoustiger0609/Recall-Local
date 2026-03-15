@@ -1,0 +1,8 @@
+﻿watched_folders:
+  - C:\Users\yashv\TestDocs
+hotkey: "<ctrl>+<shift>+f"
+models:
+  text: sentence-transformers/all-MiniLM-L6-v2
+  image: byaldi/colpali-v1.2
+  ocr: easyocr/en
+db_path: C:\Users\yashv\.recalllocal\db
